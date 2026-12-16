@@ -1,0 +1,15 @@
+{
+  "name": "hxxt-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "汇贤学堂多端项目统一工作区（混合 Workspace 模式）",
+  "scripts": {
+    "dev:pc": "npm --prefix hxxt-uni-pc run dev:h5",
+    "build:pc": "npm --prefix hxxt-uni-pc run build:h5",
+    "dev:harmony": "pnpm --dir hxxt-uni-harmonyos run dev:harmony",
+    "dev:harmony:h5": "pnpm --dir hxxt-uni-harmonyos run dev:h5",
+    "build:harmony": "pnpm --dir hxxt-uni-harmonyos run build:harmony",
+    "format:harmony": "pnpm --dir hxxt-uni-harmonyos run format",
+    "git:status": "powershell -NoProfile -Command \"foreach ($d in 'hxxt-uni','hxxt-uni-harmonyos','hxxt-uni-pc','hxxt-uni-pc-dev','hxxt-uni-view','hxxt-admin') { Write-Host ('=== ' + $d + ' ===') -ForegroundColor Cyan; git -C $d status -sb }\""
+  }
+}

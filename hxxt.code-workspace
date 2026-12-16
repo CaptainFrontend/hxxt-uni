@@ -1,0 +1,46 @@
+{
+  "folders": [
+    {
+      "name": "workspace-root",
+      "path": "."
+    },
+    {
+      "name": "hxxt-uni (H5/移动端)",
+      "path": "./hxxt-uni"
+    },
+    {
+      "name": "hxxt-uni-harmonyos (鸿蒙)",
+      "path": "./hxxt-uni-harmonyos"
+    },
+    {
+      "name": "hxxt-uni-pc (PC新版)",
+      "path": "./hxxt-uni-pc"
+    },
+    {
+      "name": "hxxt-uni-pc-dev (PC旧版)",
+      "path": "./hxxt-uni-pc-dev"
+    },
+    {
+      "name": "hxxt-uni-view (Web预览)",
+      "path": "./hxxt-uni-view"
+    },
+    {
+      "name": "hxxt-admin (ThinkPHP后台)",
+      "path": "./hxxt-admin"
+    }
+  ],
+  "settings": {
+    "git.autoRepositoryDetection": "subFolders",
+    "git.repositoryScanMaxDepth": 2,
+    "files.exclude": {
+      "**/.git": true
+    },
+    "search.exclude": {
+      "**/node_modules": true,
+      "**/unpackage": true,
+      "**/dist": true,
+      "**/vendor": true,
+      "**/runtime": true
+    }
+  }
+}

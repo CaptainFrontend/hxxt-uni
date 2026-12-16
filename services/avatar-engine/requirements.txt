@@ -1,0 +1,3 @@
+# 标准运行时仅依赖 Python 3.11 标准库，生产接入 MuseTalk/LiveTalking GPU 节点时按需启用
+fastapi>=0.115.0
+uvicorn>=0.32.0
